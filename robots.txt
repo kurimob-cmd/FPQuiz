@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kurimob-cmd.github.io/FPQuiz/sitemap.xml
+Sitemap: https://kurimob-cmd.github.io/sitemap.xml
