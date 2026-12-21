@@ -19,3 +19,12 @@ FP技能検定（ファイナンシャル・プランニング技能検定）3�
 - 法令基準日は2025年4月1日です。その後の法改正で答えが変わる場合があります。
 
 他のアプリ一覧: https://kurimob-cmd.github.io/
+
+## 他の資格試験クイズ
+
+- [基本情報技術者試験 過去問クイズ（科目A・無料・解説付き）](https://kurimob-cmd.github.io/KihonJohoQuiz/)
+- [ITパスポート 過去問クイズ（無料・解説付き）](https://kurimob-cmd.github.io/ITPassportQuiz/)
+- [第二種電気工事士 学科試験 過去問クイズ（無料・解説付き）](https://kurimob-cmd.github.io/DenkiKojiQuiz/)
+- [介護福祉士国家試験 過去問クイズ（無料・解説付き）](https://kurimob-cmd.github.io/KaigoFukushiQuiz/)
+- [応用情報技術者試験 過去問クイズ（午前・無料・解説付き）](https://kurimob-cmd.github.io/OyoJohoQuiz/)
+- [情報セキュリティマネジメント試験（SG）過去問クイズ（無料・解説付き）](https://kurimob-cmd.github.io/SgQuiz/)
